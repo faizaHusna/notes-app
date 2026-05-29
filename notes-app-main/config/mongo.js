@@ -1,0 +1,7 @@
+const mongoose = require("mongoose");
+
+mongoose.connect("mongodb://127.0.0.1:27017/notes_logs");
+
+console.log("MongoDB connected");
+
+module.exports = mongoose;
